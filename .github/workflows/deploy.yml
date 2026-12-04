@@ -6,7 +6,7 @@ on:
       - main
 
 env:
-  AWS_REGION: var.region
+  AWS_REGION: eu-north-1
   ECR_REPOSITORY: ads-platform
   ECS_CLUSTER: ads-platform-cluster
   ECS_SERVICE: ads-platform-service
